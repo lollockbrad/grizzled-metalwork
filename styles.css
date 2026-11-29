@@ -18,9 +18,8 @@ a{color:var(--ember)}
 .nav .links a:hover,.nav .links a.active{color:var(--ember)}
 @media(max-width:640px){.nav .links a{margin-left:14px}.nav .wrap{flex-wrap:wrap;row-gap:6px}.brand{font-size:.95rem}}
 .hero{padding:96px 0 80px;background:
-  radial-gradient(900px 400px at 80% -10%,rgba(194,94,46,.35),transparent 60%),
-  radial-gradient(700px 300px at 10% 110%,rgba(217,164,65,.18),transparent 60%),
-  linear-gradient(180deg,var(--iron2),var(--iron));
+  linear-gradient(180deg,rgba(23,19,15,.82),rgba(23,19,15,.55) 55%,var(--iron)),
+  url('images/eagle-hero.jpg') center 30%/cover no-repeat;
   border-bottom:1px solid var(--line)}
 .pagehead{padding:64px 0 10px}
 .kicker{color:var(--brass);font-size:.85rem;margin-bottom:16px}
