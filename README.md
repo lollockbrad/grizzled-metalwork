@@ -1,6 +1,6 @@
 # Grizzled Metalworks
 
-One-of-a-kind metal and reclaimed wood art by **Ken Steelman**.
+One-of-a-kind metal art by **Ken Steelman**.
 Built from what gets thrown away — no two pieces alike, nothing made in bulk.
 
 **Repo:** `lollockbrad/grizzled-metalwork`
