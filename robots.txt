@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://grizzled-metalwork.vercel.app/sitemap.xml
+Sitemap: https://steelman-metal-art.vercel.app/sitemap.xml
