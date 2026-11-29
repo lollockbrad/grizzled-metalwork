@@ -1,6 +1,6 @@
 :root{
   --iron:#17130f; --iron2:#221b14; --steel:#2e2620;
-  --rust:#c25e2e; --ember:#e08a3c; --brass:#d9a441;
+  --rust:#c25e2e; --ember:#e08a3c; --brass:#d9a441; --forest:#33523a; --leaf:#8ab17d;
   --bone:#f3ead9; --bone-dim:#cbbfa8;
   --line:rgba(243,234,217,.14);
 }
@@ -43,6 +43,13 @@ h2 em{font-style:normal;color:var(--rust)}
 .flag-rule span:nth-child(2){background:#f3ead9}
 .flag-rule span:nth-child(3){background:#3c3b6e}
 .made-in{color:var(--brass);letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-family:'Arial Narrow',Arial,sans-serif}
+.colors-rule{height:4px;display:flex}
+.colors-rule span{flex:1}
+.colors-rule span:nth-child(1){background:#2e5339}
+.colors-rule span:nth-child(2){background:#0d0d0d}
+.colors-rule span:nth-child(3){background:#b22234}
+.colors-rule span:nth-child(4){background:#f3ead9}
+.colors-rule span:nth-child(5){background:#3c3b6e}
 .card .body{padding:18px}
 .card h3{font-size:1rem;margin-bottom:6px}
 .card p{color:var(--bone-dim);font-size:.95rem}
@@ -50,7 +57,7 @@ h2 em{font-style:normal;color:var(--rust)}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
 .steps{list-style:none;counter-reset:s}
 .steps li{padding:16px 0 16px 52px;position:relative;border-bottom:1px solid var(--line);color:var(--bone-dim)}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:14px;width:34px;height:34px;border:1px solid var(--rust);color:var(--ember);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Arial Narrow',Arial,sans-serif}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:14px;width:34px;height:34px;border:1px solid var(--forest);color:var(--leaf);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Arial Narrow',Arial,sans-serif}
 .steps li strong{color:var(--bone);display:block;font-family:'Arial Narrow',Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:.9rem}
 .show{background:linear-gradient(180deg,rgba(194,94,46,.12),transparent);border:1px solid rgba(194,94,46,.4);border-radius:10px;padding:34px}
 .show h3{font-size:1.4rem;margin-bottom:8px}
