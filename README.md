@@ -1,4 +1,4 @@
-# Grizzled Metalworks
+# Steelman Metal Art
 
 One-of-a-kind metal art by **Ken Steelman**.
 Built from what gets thrown away — no two pieces alike, nothing made in bulk.
@@ -63,7 +63,7 @@ near the top of the file. Same fields Yoast gives you, just typed instead of for
 | Crawl access | `robots.txt` — currently allows everything |
 
 Page targets (one intent per page, no overlap):
-Home = Grizzled Metalworks / Ken Steelman brand · Gallery = his pieces ·
+Home = Steelman Metal Art / Ken Steelman brand · Gallery = his pieces ·
 Contact = how to reach / buy from Ken.
 
 Still to add once the live URL is confirmed: `sitemap.xml`, the sitemap line in
