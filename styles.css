@@ -16,7 +16,7 @@ a{color:var(--ember)}
 .brand span{color:var(--rust)}
 .nav .links a{color:var(--bone-dim);text-decoration:none;margin-left:22px;font-size:.85rem}
 .nav .links a:hover,.nav .links a.active{color:var(--ember)}
-@media(max-width:640px){.nav .links a{margin-left:14px}}
+@media(max-width:640px){.nav .links a{margin-left:14px}.nav .wrap{flex-wrap:wrap;row-gap:6px}.brand{font-size:.95rem}}
 .hero{padding:96px 0 80px;background:
   radial-gradient(900px 400px at 80% -10%,rgba(194,94,46,.35),transparent 60%),
   radial-gradient(700px 300px at 10% 110%,rgba(217,164,65,.18),transparent 60%),
