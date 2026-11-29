@@ -35,8 +35,15 @@ h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:10px}
 h2 em{font-style:normal;color:var(--rust)}
 .sub{color:var(--bone-dim);max-width:680px;margin-bottom:36px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--steel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.card{background:var(--steel);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-3px);border-color:rgba(224,138,60,.55);box-shadow:0 10px 28px rgba(0,0,0,.35)}
 .card img{width:100%;height:230px;object-fit:cover;display:block}
+.flag-rule{height:4px;display:flex}
+.flag-rule span{flex:1}
+.flag-rule span:nth-child(1){background:#b22234}
+.flag-rule span:nth-child(2){background:#f3ead9}
+.flag-rule span:nth-child(3){background:#3c3b6e}
+.made-in{color:var(--brass);letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-family:'Arial Narrow',Arial,sans-serif}
 .card .body{padding:18px}
 .card h3{font-size:1rem;margin-bottom:6px}
 .card p{color:var(--bone-dim);font-size:.95rem}
