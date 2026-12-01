@@ -50,3 +50,21 @@ Push to `main` = published live in about 30 seconds (Vercel auto-deploys).
 `dragster.html` follows Ken's 1/12 scale top fuel dragster build, newest
 entry first, Ken's own photo and his own words each time. When Ken sends
 a new photo, add a new dated entry at the top — never rewrite old entries.
+
+## Selling pieces (Available section)
+Ken sells one-of-a-kind pieces in person — no cart, no checkout, no
+shipping. The gallery page has an "Available Pieces" section
+(`gallery.html#available`) with the buying path: find it → call or email
+Ken to hold it → pick it up in person.
+
+- To list a piece for sale: add a card to the `#available-grid` in
+  gallery.html (the HTML comment there has the exact pattern) with an
+  `Available` badge, the piece's photo, its name, its price in
+  `<p class="price">`, and one line about the piece.
+- Prices come from Ken only. Never guess a price, and never treat a
+  price tag visible in a photo as a published price. A piece is only
+  "Available" once Ken confirms it is for sale.
+- When a piece sells: remove its card from the Available grid. The
+  piece stays in its gallery group below as part of Ken's body of work.
+- Ken's whole job: name a price per piece, and say when one sells.
+  Keep it that light.
