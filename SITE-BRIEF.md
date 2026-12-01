@@ -55,7 +55,13 @@ a new photo, add a new dated entry at the top — never rewrite old entries.
 Ken sells one-of-a-kind pieces in person — no cart, no checkout, no
 shipping. The gallery page has an "Available Pieces" section
 (`gallery.html#available`) with the buying path: find it → call or email
-Ken to hold it → pick it up in person.
+Ken → pick it up in person.
+
+Hold policy (Ken's rule, Dec 1, 2026): pieces are first come, first
+served — no holds without a deposit. A deposit holds a piece for up to
+two weeks while the buyer arranges pickup. Deposit amount and payment
+are worked out between Ken and the buyer; never publish an amount Ken
+has not set.
 
 - To list a piece for sale: add a card to the `#available-grid` in
   gallery.html (the HTML comment there has the exact pattern) with an
