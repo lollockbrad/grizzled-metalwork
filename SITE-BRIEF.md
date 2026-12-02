@@ -57,11 +57,9 @@ shipping. The gallery page has an "Available Pieces" section
 (`gallery.html#available`) with the buying path: find it → call or email
 Ken → pick it up in person.
 
-Hold policy (Ken's rule, Dec 1, 2026): pieces are first come, first
-served — no holds without a deposit. A deposit holds a piece for up to
-two weeks while the buyer arranges pickup. Deposit amount and payment
-are worked out between Ken and the buyer; never publish an amount Ken
-has not set.
+The site publishes no hold policy (removed Dec 1, 2026). Don't add
+first-come-first-served, deposit, or hold-duration language unless Ken
+or Bradley asks for it.
 
 - To list a piece for sale: add a card to the `#available-grid` in
   gallery.html (the HTML comment there has the exact pattern) with an
