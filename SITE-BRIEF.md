@@ -18,6 +18,10 @@ Push to `main` = published live in about 30 seconds (Vercel auto-deploys).
   preview. The site uses clean URLs (contact.html serves at /contact).
 
 ## Ken's rules — do not break these
+- Never publish Ken's home street address anywhere on the site —
+  pages, files, or images (Bradley's rule, Dec 1, 2026). The public
+  location is "Oakridge, Oregon" only. The Dec 5 venue address is
+  public and stays.
 - Metal only, no wood. Remove any wood/woodworking reference.
 - In-person pickup only, no shipping (all steel, too heavy to ship).
 - Shop name is Steelman Metal Art (not Grizzled Metalworks).
@@ -29,7 +33,8 @@ Push to `main` = published live in about 30 seconds (Vercel auto-deploys).
   (A handwritten price tag visible in a photo is NOT a published price.)
 
 ## Public facts (safe to use — Ken supplied these himself)
-- Ken Steelman, 49265 Mountain View Rd., Oakridge, Oregon 97463
+- Ken Steelman, Oakridge, Oregon (home street address is never
+  published — see rules above)
 - Phone 909/503-2177, email steelmankenneth@yahoo.com
 - Show: XMAS Extreme Metal Art Show, Sat Dec 5, 2026, 1:00–5:00 PM,
   So Metal Global Headquarters, 76296 Industrial Park Way, Oakridge, OR.
