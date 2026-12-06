@@ -139,12 +139,6 @@
       <p><strong style="color:var(--bone)">Saturday, December 5, 2026 &middot; 1:00–5:00 PM</strong><br>
       So Metal Global Headquarters<br>
       76296 Industrial Park Way, Oakridge, OR</p>
-      <div class="count" id="countdown" aria-label="Countdown to the show">
-        <div><b id="cd-d">–</b><span>Days</span></div>
-        <div><b id="cd-h">–</b><span>Hours</span></div>
-        <div><b id="cd-m">–</b><span>Minutes</span></div>
-        <div><b id="cd-s">–</b><span>Seconds</span></div>
-      </div>
       <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=XMAS+Extreme+Metal+Art+Show+-+Steelman+Metal+Art&dates=20261205T210000Z/20261206T010000Z&details=Ken+Steelman+of+Steelman+Metal+Art+is+a+listed+artist.&location=So+Metal+Global+Headquarters,+76296+Industrial+Park+Way,+Oakridge,+OR">Add to Calendar</a>
       <a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=76296+Industrial+Park+Way+Oakridge+OR">Get Directions</a>
       <p style="margin-top:26px"><img loading="lazy" src="images/show-poster.jpg" alt="XMAS Extreme Metal Art Show poster listing Ken Steelman as an artist" style="max-width:340px;width:100%;border-radius:8px;border:1px solid var(--line)"></p>
@@ -171,19 +165,5 @@
   </div>
 </footer>
 
-<script>
-  var target = new Date('2026-12-05T13:00:00-08:00').getTime();
-  function tick(){
-    var diff = target - Date.now();
-    if(diff <= 0){ document.getElementById('countdown').innerHTML = '<div><b>Today</b><span>See you there</span></div>'; return; }
-    var d = Math.floor(diff/86400000), h = Math.floor(diff%86400000/3600000),
-        m = Math.floor(diff%3600000/60000), s = Math.floor(diff%60000/1000);
-    document.getElementById('cd-d').textContent = d;
-    document.getElementById('cd-h').textContent = h;
-    document.getElementById('cd-m').textContent = m;
-    document.getElementById('cd-s').textContent = s;
-  }
-  tick(); setInterval(tick, 1000);
-</script>
 </body>
 </html>
